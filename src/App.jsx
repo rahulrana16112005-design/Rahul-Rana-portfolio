@@ -1,188 +1,128 @@
-import "./App.css";
+{/* HERO */}
+<section className="hero">
+  <h1>
+    Rahul Rana <span className="pronoun">(He/Him)</span>
+  </h1>
 
-function App() {
-  return (
-    <div className="app">
-      {/* NAVBAR */}
-      <header className="navbar">
-        <div className="logo">
-          Rahul Rana <span className="badge">✔</span>
-        </div>
-        <nav>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
+  <h2>
+    Graduate Engineer Trainee | DevOps & Cloud Enthusiast
+  </h2>
 
-      {/* HERO */}
-      <section className="hero">
-        <h1>
-          Rahul Rana <span className="pronoun">(He/Him)</span>
-        </h1>
-        <h2>
-          DevOps & Cloud Engineering Student
-        </h2>
-        <p className="headline">
-          AWS · Docker · Kubernetes · Terraform · Linux · CI/CD · Jenkins
-        </p>
-        <p className="subheadline">
-          Student at Dronacharya College of Engineering · Delhi, India
-        </p>
+  <p className="headline">
+    AWS · Docker · Kubernetes · Terraform · Linux · CI/CD · Jenkins
+  </p>
 
-        <div className="cta">
-          <a href="#projects">View Projects</a>
-          <a href="#contact" className="outline">Contact</a>
-        </div>
+  <p className="subheadline">
+    Graduate Engineer Trainee @ Surya Global Flexifilms Pvt. Ltd. · Greater Noida, India
+  </p>
 
-        <div className="open-to">
-          Open to: DevOps Engineer · Platform Engineer · Infrastructure Engineer · SRE (Junior)
-        </div>
-      </section>
+  <div className="cta">
+    <a href="#projects">View Projects</a>
+    <a href="#contact" className="outline">Contact</a>
+  </div>
 
-      {/* ABOUT */}
-      <section id="about" className="section">
-        <h3>About</h3>
-        <p>
-          I am a B.Tech (ECE) student with strong hands-on exposure to DevOps and
-          Cloud Engineering. I actively work with AWS, Docker, Kubernetes,
-          Terraform, Ansible, Jenkins, and Linux.
-        </p>
-        <p>
-          I understand CI/CD pipelines, containerization, Infrastructure as Code,
-          and basic cloud architecture. I am highly passionate about automation,
-          scalable systems, and real-world DevOps workflows.
-        </p>
-      </section>
+  <div className="open-to">
+    Open to: DevOps Engineer · Cloud Engineer · Site Reliability Engineer · Electrical & Instrumentation Engineer
+  </div>
+</section>
 
-      {/* SKILLS */}
-      <section id="skills" className="section">
-        <h3>Core Skills</h3>
+{/* ABOUT */}
+<section id="about" className="section">
+  <h3>About</h3>
 
-        <div className="skills-grid">
-          <div>
-            <h4>Cloud & DevOps</h4>
-            <ul>
-              <li>AWS (EC2, S3, IAM, VPC, EKS)</li>
-              <li>Docker & Kubernetes</li>
-              <li>Terraform (IaC)</li>
-              <li>Ansible (Basics)</li>
-            </ul>
-          </div>
+  <p>
+    I am a B.Tech (ECE) student currently working as a Graduate Engineer
+    Trainee (GET) at Surya Global Flexifilms Pvt. Ltd. in the Electrical &
+    Instrumentation Department.
+  </p>
 
-          <div>
-            <h4>CI/CD & Automation</h4>
-            <ul>
-              <li>Jenkins Pipelines</li>
-              <li>GitHub Actions</li>
-              <li>Linux & Shell Scripting</li>
-              <li>Nginx</li>
-            </ul>
-          </div>
+  <p>
+    Alongside my industrial training, I have hands-on experience in DevOps and
+    Cloud Engineering with AWS, Docker, Kubernetes, Terraform, Jenkins,
+    Linux, GitHub Actions, and CI/CD automation.
+  </p>
 
-          <div>
-            <h4>Monitoring & Practices</h4>
-            <ul>
-              <li>Prometheus & Grafana</li>
-              <li>Git & GitHub</li>
-              <li>Cloud Fundamentals</li>
-              <li>System Design (Basics)</li>
-            </ul>
-          </div>
-        </div>
-      </section>
+  <p>
+    I am passionate about automation, scalable systems, Infrastructure as Code,
+    cloud-native technologies, and solving real-world engineering problems
+    through technology.
+  </p>
+</section>
 
-      {/* PROJECTS */}
-      <section id="projects" className="section">
-        <h3>Featured Projects</h3>
+{/* EXPERIENCE */}
+<section id="experience" className="section">
+  <h3>Experience</h3>
 
-        <div className="project-grid">
-          <div className="project-card">
-            <h4>Kubernetes + Terraform (NGINX)</h4>
-            <p>
-              Deployed an NGINX application on a Kubernetes cluster using
-              Minikube. Infrastructure provisioned using Terraform following IaC
-              practices.
-            </p>
-            <span>Kubernetes · Terraform · Docker · GitHub</span>
-          </div>
+  <div className="experience">
+    <h4>Graduate Engineer Trainee (GET)</h4>
 
-          <div className="project-card">
-            <h4>CI/CD Pipeline with Jenkins</h4>
-            <p>
-              Built CI/CD pipelines for automated build, test, and deployment
-              using Jenkins and Docker.
-            </p>
-            <span>Jenkins · Docker · CI/CD</span>
-          </div>
+    <p className="meta">
+      Surya Global Flexifilms Pvt. Ltd. · Jun 2026 – Present · Greater Noida, India
+    </p>
 
-          <div className="project-card">
-            <h4>AWS Cloud Practice Labs</h4>
-            <p>
-              Hands-on labs with EC2, IAM, S3, VPC, and basic EKS architecture
-              following cloud best practices.
-            </p>
-            <span>AWS · Cloud Architecture</span>
-          </div>
-        </div>
-      </section>
+    <ul>
+      <li>Working in the Electrical & Instrumentation Department.</li>
+      <li>Learning industrial manufacturing processes including BOPP and BOPET film production.</li>
+      <li>Gaining exposure to plant operations, instrumentation systems, and process control.</li>
+      <li>Understanding quality control, maintenance practices, and production workflows.</li>
+      <li>Collaborating with engineering and operations teams on daily activities.</li>
+    </ul>
+  </div>
 
-      {/* EXPERIENCE */}
-      <section id="experience" className="section">
-        <h3>Experience</h3>
-        <div className="experience">
-          <h4>DevOps Trainee</h4>
-          <p className="meta">
-            Self-Learning / Personal Projects · Dec 2025 – Present · Remote
-          </p>
-          <ul>
-            <li>Practicing Linux system administration and shell scripting</li>
-            <li>Building Docker images and managing containers</li>
-            <li>Working with Kubernetes fundamentals</li>
-            <li>Creating CI/CD pipelines using Jenkins</li>
-            <li>Practicing IaC using Terraform and Ansible basics</li>
-          </ul>
-        </div>
-      </section>
+  <div className="experience">
+    <h4>Data Analyst Intern</h4>
 
-      {/* EDUCATION */}
-      <section id="education" className="section">
-        <h3>Education</h3>
-        <p>
-          <strong>B.Tech – Electronics & Communication Engineering</strong><br />
-          Dronacharya College of Engineering (2023 – 2027)
-        </p>
-      </section>
+    <p className="meta">
+      Bluestock Fintech · May 2026 – Present · Remote
+    </p>
 
-      {/* CONTACT */}
-      <section id="contact" className="section contact">
-        <h3>Get In Touch</h3>
-        <p>Delhi, India</p>
-        <p>phone: 9868050394</p>
-        <p>Email: rahulrana0000011@gmail.com</p>
+    <ul>
+      <li>Working on data analytics and fintech-related projects.</li>
+      <li>Using Python, Pandas, NumPy, and SQL for data analysis.</li>
+      <li>Performing data cleaning, transformation, and exploratory analysis.</li>
+      <li>Creating reports and visualizations for business insights.</li>
+    </ul>
+  </div>
 
-        <div className="links">
-          <a
-            href="https://www.linkedin.com/in/rahul-rana-b01a053ab"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn
-          </a>
-          <a href="https://github.com/rahulrana16112005-design" target="_blank" rel="noreferrer">
-            GitHub
-          </a>
-        </div>
-      </section>
+  <div className="experience">
+    <h4>DevOps Trainee</h4>
 
-      <footer className="footer">
-        Designed & Built by Rahul Rana
-      </footer>
-    </div>
-  );
-}
+    <p className="meta">
+      Self-Learning / Personal Projects · Dec 2025 – Present · Remote
+    </p>
 
-export default App;
+    <ul>
+      <li>Building CI/CD pipelines using Jenkins and GitHub Actions.</li>
+      <li>Working with Docker and Kubernetes for containerized deployments.</li>
+      <li>Practicing Infrastructure as Code using Terraform.</li>
+      <li>Learning Linux administration and shell scripting.</li>
+      <li>Building cloud-native DevOps projects on AWS.</li>
+    </ul>
+  </div>
+</section>
+
+{/* CONTACT */}
+<section id="contact" className="section contact">
+  <h3>Get In Touch</h3>
+
+  <p>Greater Noida, Uttar Pradesh, India</p>
+  <p>Email: rahulrana0000011@gmail.com</p>
+
+  <div className="links">
+    <a
+      href="https://www.linkedin.com/in/rahul-rana-devops01"
+      target="_blank"
+      rel="noreferrer"
+    >
+      LinkedIn
+    </a>
+
+    <a
+      href="https://github.com/rahulrana16112005-design"
+      target="_blank"
+      rel="noreferrer"
+    >
+      GitHub
+    </a>
+  </div>
+</section>
